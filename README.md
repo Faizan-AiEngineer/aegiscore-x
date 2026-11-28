@@ -40,7 +40,11 @@ The deterministic demo runs without model weights. For optional CPU inference, i
 | Synthetic policy comparison | Tiered witnessing completed 5,953 of 6,459 legitimate cases, compared with 5,419 under strict witnessing. All counts describe the generated workload. |
 | Bounded formal model | The checker explored 320 states and 926 transitions. Each of nine weakened variants produced a counterexample. |
 
-Read the [research paper](manuscript/final/AegisCore_X_Research_Paper_Revised.pdf), [architecture diagrams](ARCHITECTURE.md), [benchmark report](docs/phase3/BENCHMARKS.md), and [claim-to-evidence audit](manuscript/validation/RESEARCH_EVIDENCE_AUDIT.md). The [raw experiment records](research/results/) preserve earlier results, unsuccessful runs, and counterexamples. The [artifact guide](manuscript/artifacts/README.md) describes how to replay the modeled and formal checks and repeat the local experiments.
+Read the [research paper](manuscript/final/Faizan_Akhtar_AegisCore_X_2026.pdf), [architecture diagrams](ARCHITECTURE.md), [benchmark report](docs/phase3/BENCHMARKS.md), and [claim-to-evidence audit](manuscript/validation/RESEARCH_EVIDENCE_AUDIT.md). The [raw experiment records](research/results/) preserve earlier results, unsuccessful runs, and counterexamples. The [artifact guide](manuscript/artifacts/README.md) describes how to replay the modeled and formal checks and repeat the local experiments.
+
+## Citation
+
+The author-approved manuscript is available in the repository and as a [release download](https://github.com/Faizan-AiEngineer/aegiscore-x/releases/download/v0.3.0/Faizan_Akhtar_AegisCore_X_2026.pdf). The manuscript and supporting assets were synchronized after the v0.3.0 software release. The software tag still identifies the original software commit. The reserved Zenodo DOI is 10.5281/zenodo.24626898 and is not yet registered. Use the [software and paper citation metadata](CITATION.cff).
 
 ## Known limitations
 

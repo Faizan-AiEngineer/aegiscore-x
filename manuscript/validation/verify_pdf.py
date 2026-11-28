@@ -37,7 +37,8 @@ def verify(path):
         box = page.mediabox
         assert abs(box.width - 595.28) < 0.1 and abs(box.height - 841.89) < 0.1, number
         txt = page.extract_text()
-        assert len(txt.split()) > 100 and txt.strip().splitlines()[-1] == str(number), number
+        footer = page.extract_text(extraction_mode="layout").strip().splitlines()[-1].strip()
+        assert len(txt.split()) > 100 and footer == str(number), number
         content.append(txt)
         for font in fonts_in(page["/Resources"]):
             name = str(font.get("/BaseFont", font.get("/Name", font.get("/Subtype"))))

@@ -34,5 +34,5 @@ Startup and verification commands are in the [README](README.md) and [reproducti
 - In 40 real concurrent attempts, 13 committed 39,000 of 40,000 available units. Sequential end-to-end p95 was 104.12 ms.
 - Earlier pytest runs wrote disposable fixtures to the Windows C-drive temporary directory. Current tests default to the project drive. The execution guard blocked cleanup of the earlier folders.
 
-[Current research paper](manuscript/final/AegisCore_X_Research_Paper_Revised.pdf) · [Research results](docs/BENCHMARKS.md) · [Browser proof](docs/SCREENSHOTS.md) · [Release scope](docs/RELEASE_READINESS.md)
+[Current research paper](manuscript/final/Faizan_Akhtar_AegisCore_X_2026.pdf) · [Research results](docs/BENCHMARKS.md) · [Browser proof](docs/SCREENSHOTS.md) · [Release scope](docs/RELEASE_READINESS.md)
 

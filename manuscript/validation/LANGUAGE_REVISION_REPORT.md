@@ -23,7 +23,7 @@ Both prose counts include the abstract and main paragraphs and exclude headings,
 
 The revised file has selectable text, embedded fonts, three numbered display equations, numbered sections and pages, 18 internal citation destinations, and 18 bibliography source links. The LaTeX log showed no unresolved references or overfull boxes. Every page was inspected, and the pages affected by final wording changes were rendered and inspected again.
 
-The manuscript is **Category A for preparation, ready for author approval and preprint submission**. AegisCore X remains a **Category B restricted research prototype**. Author decisions and unresolved attribution are listed in the [author review checklist](../publication/AUTHOR_REVIEW_CHECKLIST.md). The existing artifact ZIP remains the snapshot of the prior edition. Use the revised files for any future author-approved submission.
+The manuscript is **Category A for preparation, ready for author approval and preprint submission**. AegisCore X remains a **Category B restricted research prototype**. Author decisions and unresolved attribution are listed in the [author review checklist](../publication/AUTHOR_REVIEW_CHECKLIST.md). The original artifact was a snapshot of the edition reviewed here. Use the author-approved files below for submission.
 
-[Revised PDF](../final/AegisCore_X_Research_Paper_Revised.pdf) · [Revised Markdown](../final/AegisCore_X_Research_Paper_Revised.md) · [Revised LaTeX](../final/AegisCore_X_Research_Paper_Revised.tex)
+[Approved PDF](../final/Faizan_Akhtar_AegisCore_X_2026.pdf) · [Revised Markdown](../final/Faizan_Akhtar_AegisCore_X_2026.md) · [Revised LaTeX](../final/Faizan_Akhtar_AegisCore_X_2026.tex)
 

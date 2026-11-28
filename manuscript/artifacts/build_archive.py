@@ -7,13 +7,14 @@ import hashlib
 import io
 import re
 from pathlib import Path
-from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
+from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile, ZipInfo
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 ARCHIVE_NAME = "AegisCore_X_v0.3.0_Research_Artifact.zip"
+APPROVED_MANUSCRIPT = "manuscript/final/Faizan_Akhtar_AegisCore_X_2026.pdf"
 INCLUDE = {
-    "configuration": [".gitattributes", ".gitignore", "LICENSE", "LICENSES.md", "LICENSES/*.txt", "pyproject.toml", "requirements*.txt", "release/THIRD_PARTY_NOTICES.md"],
+    "configuration": [".gitattributes", ".gitignore", "CITATION.cff", "LICENSE", "LICENSES.md", "LICENSES/*.txt", "pyproject.toml", "requirements*.txt", "release/THIRD_PARTY_NOTICES.md"],
     "protocol": ["README.md", "ARCHITECTURE.md", "SECURITY.md", "THREAT_MODEL.md",
                  "docs/INSTALLATION.md", "docs/DATA_DICTIONARY.md", "docs/research/*.md",
                  "docs/phase2/*.md", "docs/phase3/*.md", "manuscript/artifacts/README.md",
@@ -28,8 +29,9 @@ INCLUDE = {
     "publication analysis": ["manuscript/validation/*.py", "manuscript/validation/*.csv",
                              "manuscript/validation/*.json", "manuscript/validation/*.md",
                              "manuscript/validation/reference_sources.tsv"],
-    "paper source": ["manuscript/final/AegisCore_X_Research_Paper_Revised.md",
-                     "manuscript/final/AegisCore_X_Research_Paper_Revised.tex", "manuscript/final/references.bib",
+    "paper source": [APPROVED_MANUSCRIPT,
+                     "manuscript/final/Faizan_Akhtar_AegisCore_X_2026.md",
+                     "manuscript/final/Faizan_Akhtar_AegisCore_X_2026.tex", "manuscript/final/references.bib",
                      "manuscript/final/figures/*.pdf", "manuscript/final/figures/*.png",
                      "manuscript/final/tables/*.csv"],
 }
@@ -58,6 +60,8 @@ LICENSE_TEXTS = {
 def license_for(name, category):
     if name in LICENSE_TEXTS:
         return LICENSE_TEXTS[name]
+    if name == APPROVED_MANUSCRIPT:
+        return "CC-BY-4.0 manuscript; Bitstream Vera, GUST Font License, and OFL-1.1 embedded fonts"
     if category == "paper source" and name.endswith(".pdf"):
         return "CC-BY-4.0 artwork; Bitstream Vera embedded fonts"
     if category in {"archived evidence", "paper source"}:
@@ -73,7 +77,7 @@ def digest(data):
 
 def put(archive, name, data):
     entry = ZipInfo(name, (2026, 1, 1, 0, 0, 0))
-    entry.compress_type = ZIP_DEFLATED
+    entry.compress_type = ZIP_STORED if name == APPROVED_MANUSCRIPT else ZIP_DEFLATED
     archive.writestr(entry, data, compresslevel=9)
 
 

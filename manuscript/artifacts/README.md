@@ -1,6 +1,6 @@
 # AegisCore X v0.3.0 research artifact
 
-The ZIP has a selective copy of the experiment inputs, raw results and publication sources. Its archive root is the working directory for the commands below. All research results, including development failures and formal counterexamples, are preserved byte-for-byte. The manifest lists the included files, their checksums, and their license terms. The checksum list distributed with the GitHub release includes the ZIP hash. Inside the ZIP, MANIFEST.csv and SHA256SUMS authenticate each payload member. Check these against the local package received for review. The repository preserves the historical phase handovers. The archive includes the experiment records and reproduction guides.
+The ZIP has a selective copy of the experiment inputs, raw results and the author-approved manuscript with its editable sources. Its archive root is the working directory for the commands below. All research results, including development failures and formal counterexamples, are preserved byte-for-byte. The manifest lists the included files, their checksums, and their license terms. The checksum list distributed with the GitHub release includes the ZIP hash. Inside the ZIP, MANIFEST.csv and SHA256SUMS authenticate each payload member. Check these against the local package received for review. The repository preserves the historical phase handovers. The software tag identifies the original release, and the manuscript was synchronized after that release. The archive includes the experiment records and reproduction guides.
 
 ## Reference environment and hardware
 
@@ -49,7 +49,7 @@ Compare policy outcomes, resource relations and bounds. Local timing and process
 
 ## Rebuild paper and verify ZIP
 
-Run build_tables.py and build_figures.py under manuscript/validation to regenerate the table data and vector figures. Figure PNGs for Markdown are obtained with pdftoppm at 120 dpi. Run Tectonic on manuscript/final/AegisCore_X_Research_Paper_Revised.tex using manuscript/final as the source directory. This generates a PDF from the bundled vector figures. The bibliography is embedded in the generated LaTeX source and also available as BibTeX.
+Run build_tables.py and build_figures.py under manuscript/validation to regenerate the table data and vector figures. Figure PNGs for Markdown are obtained with pdftoppm at 120 dpi. Run Tectonic on manuscript/final/Faizan_Akhtar_AegisCore_X_2026.tex using manuscript/final as the source directory. This typesets a review copy from the bundled vector figures. The author-approved PDF included in the ZIP preserves the supplied file verbatim. The bibliography is embedded in the generated LaTeX source and also available as BibTeX.
 
 From the checkout, use the artifact builder with an output directory on your project drive, then run it with the same output directory and --verify. The checker validates member checksums and verifies that there are no unlisted members. For a full re-audit of the original local experiment history, consult the claim matrix and research evidence audit in the package.
 

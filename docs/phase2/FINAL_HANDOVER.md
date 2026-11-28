@@ -23,7 +23,7 @@ The deterministic tool runner committed a synthetic two-record read and an inter
 
 ## Research and artifacts
 
-The strict modeled profile completed 8,946 of 10,744 legitimate cases, prevented all 8,251 disallowed effects, and separately tracked 1,005 ambiguous cases. Tiered evidence increased completion to 9,896, with 884 deferred acknowledgements, 883 reconciled and one pending. A no-witness ablation equaled the intrinsic authorization result and violated evidence requirements in 457 high-impact cases. The expanded bounded model checked 256 states and 648 transitions with six successful negative controls. [Comparisons](ABLATION_STUDY.md) · [Evidence availability](EVIDENCE_AVAILABILITY_ANALYSIS.md) · [Formal report](FORMAL_VERIFICATION_REPORT.md) · [Current research paper](../../manuscript/final/AegisCore_X_Research_Paper_Revised.pdf)
+The strict modeled profile completed 8,946 of 10,744 legitimate cases, prevented all 8,251 disallowed effects, and separately tracked 1,005 ambiguous cases. Tiered evidence increased completion to 9,896, with 884 deferred acknowledgements, 883 reconciled and one pending. A no-witness ablation equaled the intrinsic authorization result and violated evidence requirements in 457 high-impact cases. The expanded bounded model checked 256 states and 648 transitions with six successful negative controls. [Comparisons](ABLATION_STUDY.md) · [Evidence availability](EVIDENCE_AVAILABILITY_ANALYSIS.md) · [Formal report](FORMAL_VERIFICATION_REPORT.md) · [Current research paper](../../manuscript/final/Faizan_Akhtar_AegisCore_X_2026.pdf)
 
 ## Quality and environment
 
