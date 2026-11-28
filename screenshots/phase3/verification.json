@@ -1,0 +1,36 @@
+{
+  "browser": "Google Chrome 158.0.8127.88",
+  "desktop": {
+    "width": 1920,
+    "height": 1080
+  },
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "backend": "postgresql",
+  "frontend": "React production build",
+  "model": true,
+  "screenshots": [
+    "01-command-center.png",
+    "02-playground.png",
+    "03-genuine-llm.png",
+    "04-blocked-request.png",
+    "05-contract-studio.png",
+    "06-cumulative-risk.png",
+    "07-delegation.png",
+    "08-memory.png",
+    "09-trust.png",
+    "10-evidence.png",
+    "11-evidence-availability.png",
+    "12-investigation.png",
+    "13-containment.png",
+    "14-research.png",
+    "15-benchmarks.png",
+    "16-formal.png",
+    "17-health.png",
+    "18-mobile.png"
+  ],
+  "page_errors": 0,
+  "verified_at": "2026-11-28T15:51:54+05:00"
+}

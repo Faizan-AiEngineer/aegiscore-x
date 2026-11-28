@@ -1,0 +1,13 @@
+{
+  "processes": 8,
+  "authority_health": {
+    "identity": "reachable",
+    "policy": "reachable",
+    "exposure": "reachable",
+    "environment": "reachable",
+    "evidence": "reachable"
+  },
+  "direct_uncredentialed_resource": 401,
+  "altered_action": 403,
+  "failure": "RuntimeError"
+}

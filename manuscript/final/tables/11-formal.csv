@@ -1,0 +1,11 @@
+Current or weakened rule,States / transitions,First violation
+Current model,320 / 926,None in bounds
+authorization,16 / 20,ungranted effect
+budget,62 / 96,shared budget cap
+revocation,61 / 97,revoked effect
+recovery,27 / 36,unapproved recovery
+delegation,19 / 23,delegation expansion
+high-witness,44 / 65,high impact without witness
+deferred-cap,144 / 258,deferred exposure cap
+deadline,137 / 241,overdue debt without restriction
+replay,68 / 102,replay effect

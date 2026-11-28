@@ -1,0 +1,7 @@
+Component,Reference configuration
+Runtime platform,"Windows, Python 3.13, Node 24 and Chrome for interface QA"
+Protected state,"PostgreSQL 17.12 protected state, local SQLite witness"
+Model,"Qwen2.5-0.5B-Instruct, Q4_K_M; llama.cpp b6862 CPU"
+Decoding,"512 token context, temperature 0, four threads, one slot"
+Workflow limits,Four tool decisions; 24 generated tokens per decision
+Load configuration,"Eight workers, four agents, four fixed workload sizes"

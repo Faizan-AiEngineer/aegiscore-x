@@ -1,0 +1,8 @@
+Evidence stratum or policy,Availability outcome,Reconciliation
+Runtime strict,1 effect / 10 common submissions,No debt
+Runtime experimental,5 effects / 10 common submissions,4/4 resolved; 8-unit peak
+Modeled two mandatory,"4,999/6,459 (77.40%)",No debt
+Modeled strict,"5,419/6,459 (83.90%)",No debt
+Modeled two-of-three,"5,573/6,459 (86.28%)",No debt
+Modeled bounded,"5,922/6,459 (91.69%)",503/503 resolved
+Modeled risk-tiered,"5,953/6,459 (92.17%)",503/503 resolved

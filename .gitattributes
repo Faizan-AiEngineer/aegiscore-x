@@ -1,0 +1,4 @@
+# Preserve archived evidence bytes across checkouts.
+research/datasets/** -text
+research/results/** -text
+

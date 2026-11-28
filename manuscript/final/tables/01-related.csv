@@ -1,0 +1,6 @@
+Work,Evaluated concern,Boundary in this study
+AgentDojo,Agent utility and security benchmark,Different fixtures and scoring sets
+AgentSpec,Rules for runtime interventions,Policy checks shared transactional state
+CaMeL and Multi-CaMeL,Data/control separation and provenance,Scoped resource effects
+Macaroons,Attenuated credentials,Exact-action grants and live state
+Certificate Transparency,Append-only verification,Local witness and durable outbox

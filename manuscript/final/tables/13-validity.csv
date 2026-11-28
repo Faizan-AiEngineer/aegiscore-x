@@ -1,0 +1,6 @@
+Threat,Consequence,Qualification
+Same model and fixed scenarios,Limited behavior variance,No population failure-rate inference
+Synthetic labels and checker predicates,Comparators reflect definitions,No claims about vendor implementations
+One local deployment per size,Host and contention confounding,Measure only observed costs
+Controlled clock and one runtime witness,Limited recovery realism,Quorum comparator is modeled
+Partial effect visibility and model bounds,Incomplete implementation assurance,Scope to protected relations and finite states

@@ -1,0 +1,7 @@
+Synthetic profile,Legitimate completion,Disallowed admission
+RBAC,"6,459/6,459 (100.00%)","4,008/4,928 (81.33%)"
+Per-request policy,"6,459/6,459 (100.00%)","2,092/4,928 (42.45%)"
+Agent guardrails,"6,459/6,459 (100.00%)","2,610/4,928 (52.96%)"
+Centralized stateful,"6,459/6,459 (100.00%)","487/4,928 (9.88%)"
+Independent multi-approval,"5,573/6,459 (86.28%)","1,585/4,928 (32.16%)"
+Full strict,"5,419/6,459 (83.90%)","0/4,928 (0.00%)"

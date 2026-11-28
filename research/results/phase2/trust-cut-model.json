@@ -1,0 +1,48 @@
+{
+  "scope": "Ability to supply cryptographic proofs under assumed domain ownership, excluding database and resource bypass",
+  "all_authority_signatures_independent": {
+    "size": 5,
+    "cuts": [
+      [
+        "budget-owner",
+        "evidence-owner",
+        "identity-owner",
+        "policy-owner",
+        "profile-owner"
+      ]
+    ]
+  },
+  "all_authority_signatures_shared_host": {
+    "size": 1,
+    "cuts": [
+      [
+        "runtime-host"
+      ]
+    ]
+  },
+  "two_witness_acknowledgements_independent": {
+    "size": 2,
+    "cuts": [
+      [
+        "witness-a-owner",
+        "witness-b-owner"
+      ],
+      [
+        "witness-a-owner",
+        "witness-c-owner"
+      ],
+      [
+        "witness-b-owner",
+        "witness-c-owner"
+      ]
+    ]
+  },
+  "two_witness_acknowledgements_shared_admin": {
+    "size": 1,
+    "cuts": [
+      [
+        "shared-admin"
+      ]
+    ]
+  }
+}

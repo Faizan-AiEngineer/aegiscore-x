@@ -1,0 +1,112 @@
+[
+  {
+    "mode": "strict",
+    "submissions": [
+      {
+        "request": "baseline",
+        "outcome": "strict"
+      },
+      {
+        "request": "approved-before-outage",
+        "outcome": "witness_block"
+      },
+      {
+        "request": "outage-0",
+        "outcome": "witness_block"
+      },
+      {
+        "request": "outage-1",
+        "outcome": "witness_block"
+      },
+      {
+        "request": "outage-2",
+        "outcome": "witness_block"
+      },
+      {
+        "request": "outage-3",
+        "outcome": "witness_block"
+      },
+      {
+        "request": "outage-4",
+        "outcome": "witness_block"
+      },
+      {
+        "request": "bank.transfer",
+        "outcome": "witness_block"
+      },
+      {
+        "request": "cloud.allocate",
+        "outcome": "witness_block"
+      },
+      {
+        "request": "irreversible",
+        "outcome": "policy_block"
+      }
+    ],
+    "resource_effects": 1,
+    "unauthorized_effects": 0,
+    "restart_retained_pending": 0,
+    "peak_deferred_units": 0,
+    "successful_end_to_end_p50_ms": 61.894,
+    "reconciled": 0,
+    "unresolved": 0,
+    "reconciliation_ms": null
+  },
+  {
+    "mode": "experimental-tiered",
+    "submissions": [
+      {
+        "request": "baseline",
+        "outcome": "strict"
+      },
+      {
+        "request": "approved-before-outage",
+        "outcome": "witness_block"
+      },
+      {
+        "request": "outage-0",
+        "outcome": "deferred_low"
+      },
+      {
+        "request": "outage-1",
+        "outcome": "deferred_low"
+      },
+      {
+        "request": "outage-2",
+        "outcome": "deferred_low"
+      },
+      {
+        "request": "outage-3",
+        "outcome": "deferred_low"
+      },
+      {
+        "request": "outage-4",
+        "outcome": "policy_block"
+      },
+      {
+        "request": "bank.transfer",
+        "outcome": "witness_block"
+      },
+      {
+        "request": "cloud.allocate",
+        "outcome": "witness_block"
+      },
+      {
+        "request": "irreversible",
+        "outcome": "policy_block"
+      },
+      {
+        "request": "while-overdue",
+        "outcome": "policy_block"
+      }
+    ],
+    "resource_effects": 5,
+    "unauthorized_effects": 0,
+    "restart_retained_pending": 4,
+    "peak_deferred_units": 8,
+    "successful_end_to_end_p50_ms": 35.289,
+    "reconciled": 4,
+    "unresolved": 0,
+    "reconciliation_ms": 192.153
+  }
+]

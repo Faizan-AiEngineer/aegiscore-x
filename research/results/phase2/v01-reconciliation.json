@@ -1,0 +1,37 @@
+{
+  "rows": 300000,
+  "unique_seed_ordinals": 300000,
+  "unknown_or_unclassified": 0,
+  "labels": {
+    "allow": 149994,
+    "deny": 100002,
+    "ambiguous": 50004
+  },
+  "per_seed": {
+    "101": {
+      "allow": 49998,
+      "deny": 33334,
+      "ambiguous": 16668
+    },
+    "211": {
+      "allow": 49998,
+      "deny": 33334,
+      "ambiguous": 16668
+    },
+    "307": {
+      "allow": 49998,
+      "deny": 33334,
+      "ambiguous": 16668
+    }
+  },
+  "full": {
+    "allow_commit": 124828,
+    "deny_block": 100002,
+    "ambiguous_block": 50004,
+    "allow_block": 25166
+  },
+  "legitimate_blocking_predicates": {
+    "witness": 25166
+  },
+  "recorded_profiles_reproduced": 90
+}

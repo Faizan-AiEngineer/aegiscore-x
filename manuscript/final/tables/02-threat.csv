@@ -1,0 +1,6 @@
+Case,Control,Trust assumption
+Conflicting model input or memory,Typed enumerated tools and provenance gate,Fixture and provenance labels are trusted
+Agent collusion or accumulated spend,Shared gross cap and atomic reservation,Compliant resource and writer lock
+Stale or altered action,"Canonical grant, live state and replay checks",Policy keys and authority are trusted
+Witness unavailable,Strict halt or reviewed bounded deferral,Fault classification and deadline clock
+Privileged host or database compromise,Outside evaluated boundary,Host and privileged administration are trusted

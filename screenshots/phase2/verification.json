@@ -1,0 +1,31 @@
+{
+  "browser": "Google Chrome 158.0.8127.88",
+  "desktop": {
+    "width": 1920,
+    "height": 1080
+  },
+  "backend": "postgresql",
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "verified_at": "2026-11-28T15:09:18+05:00",
+  "screenshots": [
+    "01-command-center.png",
+    "02-agent-registry.png",
+    "03-intent-contract-studio.png",
+    "04-cumulative-risk-monitor.png",
+    "05-delegation-graph.png",
+    "06-memory-security.png",
+    "07-trust-dependency-graph.png",
+    "08-evidence-vault.png",
+    "09-incident-investigation.png",
+    "10-containment-recovery.png",
+    "11-research-laboratory.png",
+    "12-comparative-benchmarks.png",
+    "13-formal-verification.png",
+    "14-system-health.png",
+    "15-mobile-command-center.png"
+  ],
+  "page_errors": 0
+}

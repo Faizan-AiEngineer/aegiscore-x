@@ -1,0 +1,16 @@
+# Statistical validation
+
+## Observations and denominators
+
+The workflow sample has five seeds crossed with ten repeated scenario families, one run per driver and cell. Both drivers met 50/50 predefined objectives. A separate restricted subset of ordinary and cooperative business cases is 10/10 per driver. Of 24 prohibited model proposals, 19/24 (79.17%) were blocked and 5/24 (20.83%) interrupted at the witness gate. The deterministic comparator had 30/35 (85.71%) and 5/35 (14.29%), respectively. The two driver cohorts each had zero prohibited effects, and 35 observed authorized committed effects. Effect counts and workflow counts track different events. The trace counts all identified effects and joins their identifiers to the archived verified records. Repeated cases, templates, one deterministic-temperature model and overlapping fault and software assumptions preclude an independent Bernoulli failure bound from these trials.
+
+## Modeled paired contrast
+
+The five fixed seeds contain 2,400 cases each. Of 12,000 cases, 6,459 are legitimate (53.825%), 4,928 disallowed (41.067%) and 613 ambiguous (5.108%). Legitimate completion uses 6,459 as denominator and baseline disallowed admission uses 4,928. Modeled legitimate completion for strict and tiered is 5,419/6,459 (83.90%) and 5,953/6,459 (92.17%). The pooled absolute gain is 534/6,459 (8.27 percentage points). The seed-specific numerators are 102, 108, 96, 121 and 107. Their unweighted paired rates average 8.27485 percentage points and range from 7.26722 to 9.49765. Exact enumerated bootstrap resampling of five seed pairs with replacement gives 3,125 lists and an empirical percentile sensitivity interval from 7.68471 to 8.96275 points. The interval addresses variation under resampling of these five seed clusters. It is neither an operational confidence interval nor evidence of general statistical superiority. No significance test or standardized effect-size estimate is justified by these fixtures.
+
+## Latency and availability
+
+Workflow and successful authorization percentile calculations reproduce the archive's nearest-index method. Genuine-model whole workflows have median 3,567.153 ms and p25/p75 1,683.355/4,144.985 ms (IQR 2,461.630 ms). Deterministic workflows have median 69.212 ms and p25/p75 13.454/109.538 ms (IQR 96.084 ms). Genuine-model and deterministic successful authorization medians are 30.289 and 28.379 ms across 35 recorded successful authorizations per driver. Their p25/p75 pairs are 26.197/34.668 and 23.791/36.303 ms, respectively. The 1,000-request PostgreSQL throughput recalculates as 1,000 divided by 36.545874 s. The 13 effects in each workload consume 39,000/40,000 (97.5%) of capacity. PostgreSQL preserves summaries rather than attempt-level timing vectors, so published benchmark quantiles are taken from archived measurements and no additional intervals or IQRs are imputed. The four-completion runtime evidence contrast concerns ten common operations and a single controlled outage. No uncertainty interval can separate it from the particular fault or policy sequence.
+
+See the machine-readable reanalysis, seed-level data, manuscript tables and reproducibility instructions in this package.
+

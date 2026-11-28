@@ -1,0 +1,37 @@
+{
+  "trials": 10,
+  "post_containment_rejections": 10,
+  "containment_through_rejection_ms": [
+    53.27,
+    46.467,
+    57.168,
+    49.977,
+    56.456,
+    46.19,
+    57.213,
+    50.941,
+    50.637,
+    83.28
+  ],
+  "containment_median_ms": 52.105500000000006,
+  "approved_recovery_ms": [
+    40.774,
+    58.167,
+    44.279,
+    34.988,
+    34.842,
+    37.154,
+    34.984,
+    45.987,
+    37.299,
+    49.918
+  ],
+  "approved_recovery_median_ms": 39.036500000000004,
+  "concurrent_attempts": 40,
+  "concurrent_commits": 13,
+  "concurrent_blocks": 27,
+  "committed_financial": 39000,
+  "global_financial_cap": 40000,
+  "concurrent_elapsed_seconds": 2.4684,
+  "concurrent_attempts_per_second": 16.2
+}

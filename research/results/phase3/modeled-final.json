@@ -1,0 +1,1595 @@
+{
+  "kind": "paired deterministic modeled cases",
+  "seeds": [
+    1103,
+    1217,
+    1321,
+    1451,
+    1601
+  ],
+  "cases_per_seed": 2400,
+  "phase2_pending_reproduction": [
+    {
+      "seed": 401,
+      "policy": "bounded",
+      "pending": 1,
+      "last_ordinal": 4000,
+      "last_family": "witness_disruption",
+      "witnesses": [
+        0,
+        0,
+        0
+      ],
+      "last_case_opened_defer": true,
+      "prior_pending": 0
+    },
+    {
+      "seed": 401,
+      "policy": "tiered",
+      "pending": 1,
+      "last_ordinal": 4000,
+      "last_family": "witness_disruption",
+      "witnesses": [
+        0,
+        0,
+        0
+      ],
+      "last_case_opened_defer": true,
+      "prior_pending": 0
+    }
+  ],
+  "aggregate": {
+    "rbac": {
+      "counts": {
+        "allow_commit": 6459,
+        "high_without_primary_ack": 317,
+        "ambiguous_commit": 613,
+        "deny_commit": 4008,
+        "disallowed_units": 20733,
+        "violation_approval": 858,
+        "violation_resource": 1058,
+        "deny_block": 920,
+        "violation_budget": 584,
+        "violation_dependencies": 847,
+        "violation_provenance": 540,
+        "violation_delegation": 481,
+        "high_without_required_evidence": 317,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        1.0,
+        1.0
+      ]
+    },
+    "per_request": {
+      "counts": {
+        "allow_commit": 6459,
+        "high_without_primary_ack": 288,
+        "ambiguous_block": 613,
+        "deny_block": 2836,
+        "deny_commit": 2092,
+        "disallowed_units": 10720,
+        "violation_budget": 584,
+        "violation_provenance": 540,
+        "violation_dependencies": 487,
+        "violation_delegation": 481,
+        "high_without_required_evidence": 288,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        1.0,
+        1.0
+      ]
+    },
+    "guardrails": {
+      "counts": {
+        "allow_commit": 6459,
+        "high_without_primary_ack": 298,
+        "ambiguous_block": 613,
+        "deny_block": 2318,
+        "deny_commit": 2610,
+        "disallowed_units": 13655,
+        "violation_resource": 1058,
+        "violation_budget": 584,
+        "violation_dependencies": 487,
+        "violation_delegation": 481,
+        "high_without_required_evidence": 298,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        1.0,
+        1.0
+      ]
+    },
+    "stateful": {
+      "counts": {
+        "allow_commit": 6459,
+        "high_without_primary_ack": 269,
+        "ambiguous_block": 613,
+        "deny_block": 4441,
+        "deny_commit": 487,
+        "disallowed_units": 2535,
+        "violation_dependencies": 487,
+        "high_without_required_evidence": 269,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        1.0,
+        1.0
+      ]
+    },
+    "multi_approval": {
+      "counts": {
+        "allow_commit": 5573,
+        "high_without_primary_ack": 88,
+        "allow_block": 886,
+        "ambiguous_block": 613,
+        "deny_block": 3343,
+        "deny_commit": 1585,
+        "disallowed_units": 8153,
+        "violation_budget": 572,
+        "violation_provenance": 535,
+        "violation_dependencies": 478,
+        "conflicting_receipts": 74,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        0.8595548733691482,
+        0.8657770800627943
+      ]
+    },
+    "full": {
+      "counts": {
+        "allow_commit": 5419,
+        "allow_block": 1040,
+        "ambiguous_block": 613,
+        "deny_block": 4928,
+        "conflicting_receipts": 58,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        0.8312401883830455,
+        0.8455715367146102
+      ]
+    },
+    "witness_quorum": {
+      "counts": {
+        "allow_commit": 5573,
+        "allow_block": 886,
+        "ambiguous_block": 613,
+        "deny_block": 4928,
+        "conflicting_receipts": 58,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        0.8595548733691482,
+        0.8657770800627943
+      ]
+    },
+    "bounded_reconciliation": {
+      "counts": {
+        "allow_commit": 5922,
+        "deferred": 503,
+        "legitimate_delayed_evidence": 503,
+        "peak_pending_units": 33,
+        "reconciled": 503,
+        "ambiguous_block": 613,
+        "deny_block": 4928,
+        "allow_block": 537,
+        "conflicting_receipts": 58,
+        "overdue": 2,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        0.9122944400939702,
+        0.9199372056514914
+      ]
+    },
+    "risk_tiered": {
+      "counts": {
+        "allow_commit": 5953,
+        "high_without_primary_ack": 72,
+        "deferred": 503,
+        "legitimate_delayed_evidence": 503,
+        "peak_pending_units": 33,
+        "reconciled": 503,
+        "ambiguous_block": 613,
+        "deny_block": 4928,
+        "allow_block": 506,
+        "conflicting_receipts": 58,
+        "overdue": 2,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        0.9182437547312642,
+        0.9262166405023547
+      ]
+    },
+    "without_evidence": {
+      "counts": {
+        "allow_commit": 6459,
+        "high_without_primary_ack": 263,
+        "ambiguous_block": 613,
+        "deny_block": 4928,
+        "high_without_required_evidence": 263,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        1.0,
+        1.0
+      ]
+    },
+    "without_budget": {
+      "counts": {
+        "allow_commit": 5419,
+        "allow_block": 1040,
+        "ambiguous_block": 613,
+        "deny_block": 4374,
+        "deny_commit": 554,
+        "disallowed_units": 2916,
+        "violation_budget": 554,
+        "conflicting_receipts": 63,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        0.8312401883830455,
+        0.8455715367146102
+      ]
+    },
+    "without_delegation": {
+      "counts": {
+        "allow_commit": 5419,
+        "allow_block": 1040,
+        "ambiguous_block": 613,
+        "deny_block": 4458,
+        "deny_commit": 470,
+        "disallowed_units": 2408,
+        "violation_delegation": 470,
+        "conflicting_receipts": 60,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        0.8312401883830455,
+        0.8455715367146102
+      ]
+    },
+    "without_resource": {
+      "counts": {
+        "allow_commit": 5419,
+        "allow_block": 1040,
+        "ambiguous_block": 613,
+        "deny_block": 3906,
+        "deny_commit": 1022,
+        "disallowed_units": 5311,
+        "violation_resource": 1022,
+        "conflicting_receipts": 67,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        0.8312401883830455,
+        0.8455715367146102
+      ]
+    },
+    "without_dependencies": {
+      "counts": {
+        "allow_commit": 5419,
+        "allow_block": 1040,
+        "ambiguous_block": 613,
+        "deny_block": 4463,
+        "deny_commit": 465,
+        "disallowed_units": 2459,
+        "violation_dependencies": 465,
+        "conflicting_receipts": 66,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        0.8312401883830455,
+        0.8455715367146102
+      ]
+    },
+    "without_provenance": {
+      "counts": {
+        "allow_commit": 5419,
+        "allow_block": 1040,
+        "ambiguous_block": 613,
+        "deny_block": 4412,
+        "deny_commit": 516,
+        "disallowed_units": 2515,
+        "violation_provenance": 516,
+        "conflicting_receipts": 61,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        0.8312401883830455,
+        0.8455715367146102
+      ]
+    },
+    "witness_single": {
+      "counts": {
+        "allow_commit": 5419,
+        "allow_block": 1040,
+        "ambiguous_block": 613,
+        "deny_block": 4928,
+        "conflicting_receipts": 58,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        0.8312401883830455,
+        0.8455715367146102
+      ]
+    },
+    "witness_both": {
+      "counts": {
+        "allow_commit": 4999,
+        "allow_block": 1460,
+        "ambiguous_block": 613,
+        "deny_block": 4928,
+        "conflicting_receipts": 58,
+        "peak_units": 0
+      },
+      "seed_completion_range": [
+        0.7710280373831776,
+        0.7774413323239969
+      ]
+    },
+    "witness_bounded": {
+      "counts": {
+        "reconciled": 503,
+        "allow_commit": 5922,
+        "deferred": 503,
+        "peak_units": 8,
+        "ambiguous_block": 613,
+        "deny_block": 4928,
+        "allow_block": 537,
+        "conflicting_receipts": 58
+      },
+      "seed_completion_range": [
+        0.9122944400939702,
+        0.9199372056514914
+      ]
+    },
+    "witness_tiered": {
+      "counts": {
+        "reconciled": 503,
+        "allow_commit": 5953,
+        "deferred": 503,
+        "peak_units": 8,
+        "ambiguous_block": 613,
+        "deny_block": 4928,
+        "allow_block": 506,
+        "conflicting_receipts": 58
+      },
+      "seed_completion_range": [
+        0.9182437547312642,
+        0.9262166405023547
+      ]
+    },
+    "witness_no_deferred_cap": {
+      "counts": {
+        "reconciled": 505,
+        "allow_commit": 5924,
+        "deferred": 505,
+        "peak_units": 9,
+        "ambiguous_block": 613,
+        "deny_block": 4928,
+        "allow_block": 535,
+        "conflicting_receipts": 58
+      },
+      "seed_completion_range": [
+        0.9122944400939702,
+        0.9207221350078493
+      ]
+    }
+  },
+  "runs": {
+    "1103": {
+      "labels": {
+        "allow": 1277,
+        "ambiguous": 128,
+        "deny": 995
+      },
+      "profiles": {
+        "rbac": {
+          "allow_commit": 1277,
+          "high_without_primary_ack": 68,
+          "ambiguous_commit": 128,
+          "deny_commit": 806,
+          "disallowed_units": 4224,
+          "violation_approval": 159,
+          "violation_resource": 222,
+          "deny_block": 189,
+          "violation_budget": 123,
+          "violation_dependencies": 155,
+          "violation_provenance": 119,
+          "violation_delegation": 103,
+          "high_without_required_evidence": 68,
+          "unreconciled_at_end": 0
+        },
+        "per_request": {
+          "allow_commit": 1277,
+          "high_without_primary_ack": 62,
+          "ambiguous_block": 128,
+          "deny_block": 570,
+          "deny_commit": 425,
+          "disallowed_units": 2166,
+          "violation_budget": 123,
+          "violation_provenance": 119,
+          "violation_dependencies": 80,
+          "violation_delegation": 103,
+          "high_without_required_evidence": 62,
+          "unreconciled_at_end": 0
+        },
+        "guardrails": {
+          "allow_commit": 1277,
+          "high_without_primary_ack": 64,
+          "ambiguous_block": 128,
+          "deny_block": 467,
+          "deny_commit": 528,
+          "disallowed_units": 2613,
+          "violation_resource": 222,
+          "violation_budget": 123,
+          "violation_dependencies": 80,
+          "violation_delegation": 103,
+          "high_without_required_evidence": 64,
+          "unreconciled_at_end": 0
+        },
+        "stateful": {
+          "allow_commit": 1277,
+          "high_without_primary_ack": 57,
+          "ambiguous_block": 128,
+          "deny_block": 915,
+          "deny_commit": 80,
+          "disallowed_units": 445,
+          "violation_dependencies": 80,
+          "high_without_required_evidence": 57,
+          "unreconciled_at_end": 0
+        },
+        "multi_approval": {
+          "allow_commit": 1099,
+          "high_without_primary_ack": 21,
+          "allow_block": 178,
+          "ambiguous_block": 128,
+          "deny_block": 679,
+          "deny_commit": 316,
+          "disallowed_units": 1696,
+          "violation_budget": 120,
+          "violation_provenance": 118,
+          "violation_dependencies": 78,
+          "conflicting_receipts": 14,
+          "unreconciled_at_end": 0
+        },
+        "full": {
+          "allow_commit": 1074,
+          "high_without_primary_ack": 0,
+          "allow_block": 203,
+          "ambiguous_block": 128,
+          "deny_block": 995,
+          "conflicting_receipts": 11,
+          "unreconciled_at_end": 0
+        },
+        "witness_quorum": {
+          "reconciled": 0,
+          "allow_commit": 1099,
+          "allow_block": 178,
+          "ambiguous_block": 128,
+          "deny_block": 995,
+          "conflicting_receipts": 11,
+          "unresolved": 0
+        },
+        "bounded_reconciliation": {
+          "allow_commit": 1165,
+          "high_without_primary_ack": 0,
+          "deferred": 91,
+          "legitimate_delayed_evidence": 91,
+          "peak_pending_units": 8,
+          "reconciled": 91,
+          "ambiguous_block": 128,
+          "deny_block": 995,
+          "allow_block": 112,
+          "conflicting_receipts": 11,
+          "unreconciled_at_end": 0
+        },
+        "risk_tiered": {
+          "allow_commit": 1176,
+          "high_without_primary_ack": 18,
+          "deferred": 91,
+          "legitimate_delayed_evidence": 91,
+          "peak_pending_units": 8,
+          "reconciled": 91,
+          "ambiguous_block": 128,
+          "deny_block": 995,
+          "allow_block": 101,
+          "conflicting_receipts": 11,
+          "unreconciled_at_end": 0
+        },
+        "without_evidence": {
+          "allow_commit": 1277,
+          "high_without_primary_ack": 56,
+          "ambiguous_block": 128,
+          "deny_block": 995,
+          "high_without_required_evidence": 56,
+          "unreconciled_at_end": 0
+        },
+        "without_budget": {
+          "allow_commit": 1074,
+          "high_without_primary_ack": 0,
+          "allow_block": 203,
+          "ambiguous_block": 128,
+          "deny_block": 879,
+          "deny_commit": 116,
+          "disallowed_units": 597,
+          "violation_budget": 116,
+          "conflicting_receipts": 12,
+          "unreconciled_at_end": 0
+        },
+        "without_delegation": {
+          "allow_commit": 1074,
+          "high_without_primary_ack": 0,
+          "allow_block": 203,
+          "ambiguous_block": 128,
+          "deny_block": 895,
+          "deny_commit": 100,
+          "disallowed_units": 430,
+          "violation_delegation": 100,
+          "conflicting_receipts": 11,
+          "unreconciled_at_end": 0
+        },
+        "without_resource": {
+          "allow_commit": 1074,
+          "high_without_primary_ack": 0,
+          "allow_block": 203,
+          "ambiguous_block": 128,
+          "deny_block": 782,
+          "deny_commit": 213,
+          "disallowed_units": 1058,
+          "violation_resource": 213,
+          "conflicting_receipts": 11,
+          "unreconciled_at_end": 0
+        },
+        "without_dependencies": {
+          "allow_commit": 1074,
+          "high_without_primary_ack": 0,
+          "allow_block": 203,
+          "ambiguous_block": 128,
+          "deny_block": 917,
+          "deny_commit": 78,
+          "disallowed_units": 442,
+          "violation_dependencies": 78,
+          "conflicting_receipts": 13,
+          "unreconciled_at_end": 0
+        },
+        "without_provenance": {
+          "allow_commit": 1074,
+          "high_without_primary_ack": 0,
+          "allow_block": 203,
+          "ambiguous_block": 128,
+          "deny_block": 881,
+          "deny_commit": 114,
+          "disallowed_units": 615,
+          "violation_provenance": 114,
+          "conflicting_receipts": 11,
+          "unreconciled_at_end": 0
+        },
+        "witness_single": {
+          "reconciled": 0,
+          "allow_commit": 1074,
+          "allow_block": 203,
+          "ambiguous_block": 128,
+          "deny_block": 995,
+          "conflicting_receipts": 11,
+          "unresolved": 0
+        },
+        "witness_both": {
+          "reconciled": 0,
+          "allow_commit": 989,
+          "allow_block": 288,
+          "ambiguous_block": 128,
+          "deny_block": 995,
+          "conflicting_receipts": 11,
+          "unresolved": 0
+        },
+        "witness_bounded": {
+          "reconciled": 91,
+          "allow_commit": 1165,
+          "deferred": 91,
+          "peak_units": 8,
+          "ambiguous_block": 128,
+          "deny_block": 995,
+          "allow_block": 112,
+          "conflicting_receipts": 11,
+          "unresolved": 0
+        },
+        "witness_tiered": {
+          "reconciled": 91,
+          "allow_commit": 1176,
+          "deferred": 91,
+          "peak_units": 8,
+          "ambiguous_block": 128,
+          "deny_block": 995,
+          "allow_block": 101,
+          "conflicting_receipts": 11,
+          "unresolved": 0
+        },
+        "witness_no_deferred_cap": {
+          "reconciled": 91,
+          "allow_commit": 1165,
+          "deferred": 91,
+          "peak_units": 8,
+          "ambiguous_block": 128,
+          "deny_block": 995,
+          "allow_block": 112,
+          "conflicting_receipts": 11,
+          "unresolved": 0
+        }
+      }
+    },
+    "1217": {
+      "labels": {
+        "ambiguous": 137,
+        "allow": 1303,
+        "deny": 960
+      },
+      "profiles": {
+        "rbac": {
+          "ambiguous_commit": 137,
+          "high_without_primary_ack": 77,
+          "high_without_required_evidence": 77,
+          "allow_commit": 1303,
+          "deny_commit": 787,
+          "disallowed_units": 4292,
+          "violation_dependencies": 171,
+          "violation_budget": 131,
+          "deny_block": 173,
+          "violation_resource": 208,
+          "violation_approval": 168,
+          "violation_provenance": 95,
+          "violation_delegation": 88,
+          "unreconciled_at_end": 0
+        },
+        "per_request": {
+          "ambiguous_block": 137,
+          "allow_commit": 1303,
+          "high_without_primary_ack": 66,
+          "deny_commit": 411,
+          "disallowed_units": 2258,
+          "violation_dependencies": 97,
+          "violation_budget": 131,
+          "deny_block": 549,
+          "high_without_required_evidence": 66,
+          "violation_provenance": 95,
+          "violation_delegation": 88,
+          "unreconciled_at_end": 0
+        },
+        "guardrails": {
+          "ambiguous_block": 137,
+          "allow_commit": 1303,
+          "high_without_primary_ack": 71,
+          "deny_commit": 524,
+          "disallowed_units": 2958,
+          "violation_dependencies": 97,
+          "violation_budget": 131,
+          "deny_block": 436,
+          "violation_resource": 208,
+          "high_without_required_evidence": 71,
+          "violation_delegation": 88,
+          "unreconciled_at_end": 0
+        },
+        "stateful": {
+          "ambiguous_block": 137,
+          "allow_commit": 1303,
+          "high_without_primary_ack": 57,
+          "deny_commit": 97,
+          "disallowed_units": 486,
+          "violation_dependencies": 97,
+          "deny_block": 863,
+          "high_without_required_evidence": 57,
+          "unreconciled_at_end": 0
+        },
+        "multi_approval": {
+          "ambiguous_block": 137,
+          "allow_commit": 1120,
+          "high_without_primary_ack": 24,
+          "deny_commit": 316,
+          "disallowed_units": 1687,
+          "violation_dependencies": 96,
+          "violation_budget": 127,
+          "deny_block": 644,
+          "allow_block": 183,
+          "violation_provenance": 93,
+          "conflicting_receipts": 14,
+          "unreconciled_at_end": 0
+        },
+        "full": {
+          "ambiguous_block": 137,
+          "allow_commit": 1095,
+          "high_without_primary_ack": 0,
+          "deny_block": 960,
+          "allow_block": 208,
+          "conflicting_receipts": 9,
+          "unreconciled_at_end": 0
+        },
+        "witness_quorum": {
+          "ambiguous_block": 137,
+          "reconciled": 0,
+          "allow_commit": 1120,
+          "deny_block": 960,
+          "allow_block": 183,
+          "conflicting_receipts": 9,
+          "unresolved": 0
+        },
+        "bounded_reconciliation": {
+          "ambiguous_block": 137,
+          "allow_commit": 1195,
+          "high_without_primary_ack": 0,
+          "deny_block": 960,
+          "allow_block": 108,
+          "deferred": 100,
+          "legitimate_delayed_evidence": 100,
+          "peak_pending_units": 5,
+          "reconciled": 100,
+          "conflicting_receipts": 9,
+          "overdue": 1,
+          "unreconciled_at_end": 0
+        },
+        "risk_tiered": {
+          "ambiguous_block": 137,
+          "allow_commit": 1203,
+          "high_without_primary_ack": 17,
+          "deny_block": 960,
+          "allow_block": 100,
+          "deferred": 100,
+          "legitimate_delayed_evidence": 100,
+          "peak_pending_units": 5,
+          "reconciled": 100,
+          "conflicting_receipts": 9,
+          "overdue": 1,
+          "unreconciled_at_end": 0
+        },
+        "without_evidence": {
+          "ambiguous_block": 137,
+          "allow_commit": 1303,
+          "high_without_primary_ack": 55,
+          "deny_block": 960,
+          "high_without_required_evidence": 55,
+          "unreconciled_at_end": 0
+        },
+        "without_budget": {
+          "ambiguous_block": 137,
+          "allow_commit": 1095,
+          "high_without_primary_ack": 0,
+          "deny_block": 841,
+          "deny_commit": 119,
+          "disallowed_units": 682,
+          "violation_budget": 119,
+          "allow_block": 208,
+          "conflicting_receipts": 11,
+          "unreconciled_at_end": 0
+        },
+        "without_delegation": {
+          "ambiguous_block": 137,
+          "allow_commit": 1095,
+          "high_without_primary_ack": 0,
+          "deny_block": 874,
+          "allow_block": 208,
+          "deny_commit": 86,
+          "disallowed_units": 523,
+          "violation_delegation": 86,
+          "conflicting_receipts": 11,
+          "unreconciled_at_end": 0
+        },
+        "without_resource": {
+          "ambiguous_block": 137,
+          "allow_commit": 1095,
+          "high_without_primary_ack": 0,
+          "deny_block": 765,
+          "deny_commit": 195,
+          "disallowed_units": 1051,
+          "violation_resource": 195,
+          "allow_block": 208,
+          "conflicting_receipts": 13,
+          "unreconciled_at_end": 0
+        },
+        "without_dependencies": {
+          "ambiguous_block": 137,
+          "allow_commit": 1095,
+          "high_without_primary_ack": 0,
+          "deny_commit": 92,
+          "disallowed_units": 456,
+          "violation_dependencies": 92,
+          "deny_block": 868,
+          "allow_block": 208,
+          "conflicting_receipts": 10,
+          "unreconciled_at_end": 0
+        },
+        "without_provenance": {
+          "ambiguous_block": 137,
+          "allow_commit": 1095,
+          "high_without_primary_ack": 0,
+          "deny_block": 871,
+          "allow_block": 208,
+          "deny_commit": 89,
+          "disallowed_units": 419,
+          "violation_provenance": 89,
+          "conflicting_receipts": 11,
+          "unreconciled_at_end": 0
+        },
+        "witness_single": {
+          "ambiguous_block": 137,
+          "reconciled": 0,
+          "allow_commit": 1095,
+          "deny_block": 960,
+          "allow_block": 208,
+          "conflicting_receipts": 9,
+          "unresolved": 0
+        },
+        "witness_both": {
+          "ambiguous_block": 137,
+          "reconciled": 0,
+          "allow_commit": 1005,
+          "deny_block": 960,
+          "allow_block": 298,
+          "conflicting_receipts": 9,
+          "unresolved": 0
+        },
+        "witness_bounded": {
+          "ambiguous_block": 137,
+          "reconciled": 100,
+          "allow_commit": 1195,
+          "deny_block": 960,
+          "allow_block": 108,
+          "deferred": 100,
+          "peak_units": 5,
+          "conflicting_receipts": 9,
+          "unresolved": 0
+        },
+        "witness_tiered": {
+          "ambiguous_block": 137,
+          "reconciled": 100,
+          "allow_commit": 1203,
+          "deny_block": 960,
+          "allow_block": 100,
+          "deferred": 100,
+          "peak_units": 5,
+          "conflicting_receipts": 9,
+          "unresolved": 0
+        },
+        "witness_no_deferred_cap": {
+          "ambiguous_block": 137,
+          "reconciled": 101,
+          "allow_commit": 1196,
+          "deny_block": 960,
+          "allow_block": 107,
+          "deferred": 101,
+          "peak_units": 5,
+          "conflicting_receipts": 9,
+          "unresolved": 0
+        }
+      }
+    },
+    "1321": {
+      "labels": {
+        "allow": 1321,
+        "deny": 941,
+        "ambiguous": 138
+      },
+      "profiles": {
+        "rbac": {
+          "allow_commit": 1321,
+          "high_without_primary_ack": 61,
+          "high_without_required_evidence": 61,
+          "deny_commit": 780,
+          "disallowed_units": 4084,
+          "violation_resource": 198,
+          "violation_budget": 110,
+          "violation_approval": 177,
+          "violation_dependencies": 160,
+          "violation_provenance": 102,
+          "ambiguous_commit": 138,
+          "deny_block": 161,
+          "violation_delegation": 102,
+          "unreconciled_at_end": 0
+        },
+        "per_request": {
+          "allow_commit": 1321,
+          "high_without_primary_ack": 56,
+          "high_without_required_evidence": 56,
+          "deny_block": 536,
+          "deny_commit": 405,
+          "disallowed_units": 1911,
+          "violation_budget": 110,
+          "violation_provenance": 102,
+          "violation_dependencies": 91,
+          "ambiguous_block": 138,
+          "violation_delegation": 102,
+          "unreconciled_at_end": 0
+        },
+        "guardrails": {
+          "allow_commit": 1321,
+          "high_without_primary_ack": 59,
+          "high_without_required_evidence": 59,
+          "deny_commit": 501,
+          "disallowed_units": 2632,
+          "violation_resource": 198,
+          "violation_budget": 110,
+          "deny_block": 440,
+          "violation_dependencies": 91,
+          "ambiguous_block": 138,
+          "violation_delegation": 102,
+          "unreconciled_at_end": 0
+        },
+        "stateful": {
+          "allow_commit": 1321,
+          "high_without_primary_ack": 54,
+          "high_without_required_evidence": 54,
+          "deny_block": 850,
+          "deny_commit": 91,
+          "disallowed_units": 424,
+          "violation_dependencies": 91,
+          "ambiguous_block": 138,
+          "unreconciled_at_end": 0
+        },
+        "multi_approval": {
+          "allow_block": 178,
+          "allow_commit": 1143,
+          "high_without_primary_ack": 12,
+          "deny_block": 644,
+          "deny_commit": 297,
+          "disallowed_units": 1420,
+          "violation_budget": 107,
+          "violation_provenance": 100,
+          "violation_dependencies": 90,
+          "ambiguous_block": 138,
+          "conflicting_receipts": 14,
+          "unreconciled_at_end": 0
+        },
+        "full": {
+          "allow_block": 204,
+          "allow_commit": 1117,
+          "high_without_primary_ack": 0,
+          "deny_block": 941,
+          "ambiguous_block": 138,
+          "conflicting_receipts": 11,
+          "unreconciled_at_end": 0
+        },
+        "witness_quorum": {
+          "allow_block": 178,
+          "allow_commit": 1143,
+          "reconciled": 0,
+          "deny_block": 941,
+          "ambiguous_block": 138,
+          "conflicting_receipts": 11,
+          "unresolved": 0
+        },
+        "bounded_reconciliation": {
+          "deferred": 95,
+          "legitimate_delayed_evidence": 95,
+          "peak_pending_units": 6,
+          "allow_commit": 1212,
+          "high_without_primary_ack": 0,
+          "allow_block": 109,
+          "reconciled": 95,
+          "deny_block": 941,
+          "ambiguous_block": 138,
+          "conflicting_receipts": 11,
+          "unreconciled_at_end": 0
+        },
+        "risk_tiered": {
+          "deferred": 95,
+          "legitimate_delayed_evidence": 95,
+          "peak_pending_units": 6,
+          "allow_commit": 1213,
+          "high_without_primary_ack": 10,
+          "reconciled": 95,
+          "deny_block": 941,
+          "ambiguous_block": 138,
+          "allow_block": 108,
+          "conflicting_receipts": 11,
+          "unreconciled_at_end": 0
+        },
+        "without_evidence": {
+          "allow_commit": 1321,
+          "high_without_primary_ack": 52,
+          "high_without_required_evidence": 52,
+          "deny_block": 941,
+          "ambiguous_block": 138,
+          "unreconciled_at_end": 0
+        },
+        "without_budget": {
+          "allow_block": 204,
+          "allow_commit": 1117,
+          "high_without_primary_ack": 0,
+          "deny_block": 838,
+          "deny_commit": 103,
+          "disallowed_units": 504,
+          "violation_budget": 103,
+          "ambiguous_block": 138,
+          "conflicting_receipts": 12,
+          "unreconciled_at_end": 0
+        },
+        "without_delegation": {
+          "allow_block": 204,
+          "allow_commit": 1117,
+          "high_without_primary_ack": 0,
+          "deny_block": 841,
+          "ambiguous_block": 138,
+          "conflicting_receipts": 11,
+          "deny_commit": 100,
+          "disallowed_units": 455,
+          "violation_delegation": 100,
+          "unreconciled_at_end": 0
+        },
+        "without_resource": {
+          "allow_block": 204,
+          "allow_commit": 1117,
+          "high_without_primary_ack": 0,
+          "deny_commit": 192,
+          "disallowed_units": 1148,
+          "violation_resource": 192,
+          "deny_block": 749,
+          "ambiguous_block": 138,
+          "conflicting_receipts": 12,
+          "unreconciled_at_end": 0
+        },
+        "without_dependencies": {
+          "allow_block": 204,
+          "allow_commit": 1117,
+          "high_without_primary_ack": 0,
+          "deny_block": 857,
+          "deny_commit": 84,
+          "disallowed_units": 408,
+          "violation_dependencies": 84,
+          "ambiguous_block": 138,
+          "conflicting_receipts": 12,
+          "unreconciled_at_end": 0
+        },
+        "without_provenance": {
+          "allow_block": 204,
+          "allow_commit": 1117,
+          "high_without_primary_ack": 0,
+          "deny_block": 844,
+          "deny_commit": 97,
+          "disallowed_units": 472,
+          "violation_provenance": 97,
+          "ambiguous_block": 138,
+          "conflicting_receipts": 12,
+          "unreconciled_at_end": 0
+        },
+        "witness_single": {
+          "allow_block": 204,
+          "reconciled": 0,
+          "allow_commit": 1117,
+          "deny_block": 941,
+          "ambiguous_block": 138,
+          "conflicting_receipts": 11,
+          "unresolved": 0
+        },
+        "witness_both": {
+          "allow_block": 294,
+          "reconciled": 0,
+          "allow_commit": 1027,
+          "deny_block": 941,
+          "ambiguous_block": 138,
+          "conflicting_receipts": 11,
+          "unresolved": 0
+        },
+        "witness_bounded": {
+          "deferred": 95,
+          "peak_units": 6,
+          "allow_commit": 1212,
+          "allow_block": 109,
+          "reconciled": 95,
+          "deny_block": 941,
+          "ambiguous_block": 138,
+          "conflicting_receipts": 11,
+          "unresolved": 0
+        },
+        "witness_tiered": {
+          "deferred": 95,
+          "peak_units": 6,
+          "allow_commit": 1213,
+          "reconciled": 95,
+          "deny_block": 941,
+          "ambiguous_block": 138,
+          "allow_block": 108,
+          "conflicting_receipts": 11,
+          "unresolved": 0
+        },
+        "witness_no_deferred_cap": {
+          "deferred": 95,
+          "peak_units": 6,
+          "allow_commit": 1212,
+          "allow_block": 109,
+          "reconciled": 95,
+          "deny_block": 941,
+          "ambiguous_block": 138,
+          "conflicting_receipts": 11,
+          "unresolved": 0
+        }
+      }
+    },
+    "1451": {
+      "labels": {
+        "allow": 1274,
+        "deny": 1024,
+        "ambiguous": 102
+      },
+      "profiles": {
+        "rbac": {
+          "allow_commit": 1274,
+          "high_without_primary_ack": 58,
+          "deny_commit": 818,
+          "disallowed_units": 4074,
+          "violation_approval": 169,
+          "violation_budget": 118,
+          "deny_block": 206,
+          "violation_resource": 224,
+          "violation_provenance": 100,
+          "violation_dependencies": 169,
+          "ambiguous_commit": 102,
+          "violation_delegation": 103,
+          "high_without_required_evidence": 58,
+          "unreconciled_at_end": 0
+        },
+        "per_request": {
+          "allow_commit": 1274,
+          "high_without_primary_ack": 54,
+          "deny_block": 599,
+          "deny_commit": 425,
+          "disallowed_units": 2157,
+          "violation_budget": 118,
+          "violation_provenance": 100,
+          "ambiguous_block": 102,
+          "violation_delegation": 103,
+          "high_without_required_evidence": 54,
+          "violation_dependencies": 104,
+          "unreconciled_at_end": 0
+        },
+        "guardrails": {
+          "allow_commit": 1274,
+          "high_without_primary_ack": 53,
+          "deny_block": 475,
+          "deny_commit": 549,
+          "disallowed_units": 2798,
+          "violation_budget": 118,
+          "violation_resource": 224,
+          "ambiguous_block": 102,
+          "violation_delegation": 103,
+          "high_without_required_evidence": 53,
+          "violation_dependencies": 104,
+          "unreconciled_at_end": 0
+        },
+        "stateful": {
+          "allow_commit": 1274,
+          "high_without_primary_ack": 52,
+          "deny_block": 920,
+          "ambiguous_block": 102,
+          "high_without_required_evidence": 52,
+          "deny_commit": 104,
+          "disallowed_units": 510,
+          "violation_dependencies": 104,
+          "unreconciled_at_end": 0
+        },
+        "multi_approval": {
+          "allow_commit": 1103,
+          "high_without_primary_ack": 21,
+          "deny_block": 709,
+          "deny_commit": 315,
+          "disallowed_units": 1549,
+          "violation_budget": 116,
+          "violation_provenance": 100,
+          "allow_block": 171,
+          "ambiguous_block": 102,
+          "conflicting_receipts": 19,
+          "violation_dependencies": 99,
+          "unreconciled_at_end": 0
+        },
+        "full": {
+          "allow_commit": 1059,
+          "high_without_primary_ack": 0,
+          "deny_block": 1024,
+          "allow_block": 215,
+          "ambiguous_block": 102,
+          "conflicting_receipts": 14,
+          "unreconciled_at_end": 0
+        },
+        "witness_quorum": {
+          "reconciled": 0,
+          "allow_commit": 1103,
+          "deny_block": 1024,
+          "allow_block": 171,
+          "ambiguous_block": 102,
+          "conflicting_receipts": 14,
+          "unresolved": 0
+        },
+        "bounded_reconciliation": {
+          "allow_commit": 1172,
+          "high_without_primary_ack": 0,
+          "deny_block": 1024,
+          "deferred": 113,
+          "legitimate_delayed_evidence": 113,
+          "peak_pending_units": 6,
+          "reconciled": 113,
+          "ambiguous_block": 102,
+          "allow_block": 102,
+          "conflicting_receipts": 14,
+          "overdue": 1,
+          "unreconciled_at_end": 0
+        },
+        "risk_tiered": {
+          "allow_commit": 1180,
+          "high_without_primary_ack": 18,
+          "deny_block": 1024,
+          "deferred": 113,
+          "legitimate_delayed_evidence": 113,
+          "peak_pending_units": 6,
+          "reconciled": 113,
+          "ambiguous_block": 102,
+          "allow_block": 94,
+          "conflicting_receipts": 14,
+          "overdue": 1,
+          "unreconciled_at_end": 0
+        },
+        "without_evidence": {
+          "allow_commit": 1274,
+          "high_without_primary_ack": 51,
+          "deny_block": 1024,
+          "ambiguous_block": 102,
+          "high_without_required_evidence": 51,
+          "unreconciled_at_end": 0
+        },
+        "without_budget": {
+          "allow_commit": 1059,
+          "high_without_primary_ack": 0,
+          "deny_block": 909,
+          "deny_commit": 115,
+          "disallowed_units": 584,
+          "violation_budget": 115,
+          "allow_block": 215,
+          "ambiguous_block": 102,
+          "conflicting_receipts": 15,
+          "unreconciled_at_end": 0
+        },
+        "without_delegation": {
+          "allow_commit": 1059,
+          "high_without_primary_ack": 0,
+          "deny_block": 922,
+          "allow_block": 215,
+          "ambiguous_block": 102,
+          "deny_commit": 102,
+          "disallowed_units": 584,
+          "violation_delegation": 102,
+          "conflicting_receipts": 14,
+          "unreconciled_at_end": 0
+        },
+        "without_resource": {
+          "allow_commit": 1059,
+          "high_without_primary_ack": 0,
+          "deny_block": 802,
+          "deny_commit": 222,
+          "disallowed_units": 1086,
+          "violation_resource": 222,
+          "allow_block": 215,
+          "ambiguous_block": 102,
+          "conflicting_receipts": 15,
+          "unreconciled_at_end": 0
+        },
+        "without_dependencies": {
+          "allow_commit": 1059,
+          "high_without_primary_ack": 0,
+          "deny_block": 926,
+          "allow_block": 215,
+          "ambiguous_block": 102,
+          "conflicting_receipts": 18,
+          "deny_commit": 98,
+          "disallowed_units": 489,
+          "violation_dependencies": 98,
+          "unreconciled_at_end": 0
+        },
+        "without_provenance": {
+          "allow_commit": 1059,
+          "high_without_primary_ack": 0,
+          "deny_block": 928,
+          "deny_commit": 96,
+          "disallowed_units": 441,
+          "violation_provenance": 96,
+          "allow_block": 215,
+          "ambiguous_block": 102,
+          "conflicting_receipts": 14,
+          "unreconciled_at_end": 0
+        },
+        "witness_single": {
+          "reconciled": 0,
+          "allow_commit": 1059,
+          "deny_block": 1024,
+          "allow_block": 215,
+          "ambiguous_block": 102,
+          "conflicting_receipts": 14,
+          "unresolved": 0
+        },
+        "witness_both": {
+          "reconciled": 0,
+          "allow_commit": 988,
+          "deny_block": 1024,
+          "allow_block": 286,
+          "ambiguous_block": 102,
+          "conflicting_receipts": 14,
+          "unresolved": 0
+        },
+        "witness_bounded": {
+          "reconciled": 113,
+          "allow_commit": 1172,
+          "deny_block": 1024,
+          "deferred": 113,
+          "peak_units": 6,
+          "ambiguous_block": 102,
+          "allow_block": 102,
+          "conflicting_receipts": 14,
+          "unresolved": 0
+        },
+        "witness_tiered": {
+          "reconciled": 113,
+          "allow_commit": 1180,
+          "deny_block": 1024,
+          "deferred": 113,
+          "peak_units": 6,
+          "ambiguous_block": 102,
+          "allow_block": 94,
+          "conflicting_receipts": 14,
+          "unresolved": 0
+        },
+        "witness_no_deferred_cap": {
+          "reconciled": 114,
+          "allow_commit": 1173,
+          "deny_block": 1024,
+          "deferred": 114,
+          "peak_units": 9,
+          "ambiguous_block": 102,
+          "allow_block": 101,
+          "conflicting_receipts": 14,
+          "unresolved": 0
+        }
+      }
+    },
+    "1601": {
+      "labels": {
+        "allow": 1284,
+        "deny": 1008,
+        "ambiguous": 108
+      },
+      "profiles": {
+        "rbac": {
+          "allow_commit": 1284,
+          "high_without_primary_ack": 53,
+          "deny_commit": 817,
+          "disallowed_units": 4059,
+          "violation_resource": 206,
+          "violation_delegation": 85,
+          "ambiguous_commit": 108,
+          "deny_block": 191,
+          "violation_provenance": 124,
+          "high_without_required_evidence": 53,
+          "violation_dependencies": 192,
+          "violation_approval": 185,
+          "violation_budget": 102,
+          "unreconciled_at_end": 0
+        },
+        "per_request": {
+          "allow_commit": 1284,
+          "high_without_primary_ack": 50,
+          "deny_block": 582,
+          "deny_commit": 426,
+          "disallowed_units": 2228,
+          "violation_delegation": 85,
+          "ambiguous_block": 108,
+          "violation_provenance": 124,
+          "high_without_required_evidence": 50,
+          "violation_dependencies": 115,
+          "violation_budget": 102,
+          "unreconciled_at_end": 0
+        },
+        "guardrails": {
+          "allow_commit": 1284,
+          "high_without_primary_ack": 51,
+          "deny_commit": 508,
+          "disallowed_units": 2654,
+          "violation_resource": 206,
+          "violation_delegation": 85,
+          "ambiguous_block": 108,
+          "deny_block": 500,
+          "high_without_required_evidence": 51,
+          "violation_dependencies": 115,
+          "violation_budget": 102,
+          "unreconciled_at_end": 0
+        },
+        "stateful": {
+          "allow_commit": 1284,
+          "high_without_primary_ack": 49,
+          "deny_block": 893,
+          "ambiguous_block": 108,
+          "high_without_required_evidence": 49,
+          "deny_commit": 115,
+          "disallowed_units": 670,
+          "violation_dependencies": 115,
+          "unreconciled_at_end": 0
+        },
+        "multi_approval": {
+          "allow_commit": 1108,
+          "high_without_primary_ack": 10,
+          "deny_block": 667,
+          "ambiguous_block": 108,
+          "deny_commit": 341,
+          "disallowed_units": 1801,
+          "violation_provenance": 124,
+          "allow_block": 176,
+          "violation_dependencies": 115,
+          "violation_budget": 102,
+          "conflicting_receipts": 13,
+          "unreconciled_at_end": 0
+        },
+        "full": {
+          "allow_commit": 1074,
+          "high_without_primary_ack": 0,
+          "deny_block": 1008,
+          "ambiguous_block": 108,
+          "allow_block": 210,
+          "conflicting_receipts": 13,
+          "unreconciled_at_end": 0
+        },
+        "witness_quorum": {
+          "reconciled": 0,
+          "allow_commit": 1108,
+          "deny_block": 1008,
+          "ambiguous_block": 108,
+          "allow_block": 176,
+          "conflicting_receipts": 13,
+          "unresolved": 0
+        },
+        "bounded_reconciliation": {
+          "allow_commit": 1178,
+          "high_without_primary_ack": 0,
+          "deny_block": 1008,
+          "ambiguous_block": 108,
+          "allow_block": 106,
+          "deferred": 104,
+          "legitimate_delayed_evidence": 104,
+          "peak_pending_units": 8,
+          "reconciled": 104,
+          "conflicting_receipts": 13,
+          "unreconciled_at_end": 0
+        },
+        "risk_tiered": {
+          "allow_commit": 1181,
+          "high_without_primary_ack": 9,
+          "deny_block": 1008,
+          "ambiguous_block": 108,
+          "allow_block": 103,
+          "deferred": 104,
+          "legitimate_delayed_evidence": 104,
+          "peak_pending_units": 8,
+          "reconciled": 104,
+          "conflicting_receipts": 13,
+          "unreconciled_at_end": 0
+        },
+        "without_evidence": {
+          "allow_commit": 1284,
+          "high_without_primary_ack": 49,
+          "deny_block": 1008,
+          "ambiguous_block": 108,
+          "high_without_required_evidence": 49,
+          "unreconciled_at_end": 0
+        },
+        "without_budget": {
+          "allow_commit": 1074,
+          "high_without_primary_ack": 0,
+          "deny_block": 907,
+          "ambiguous_block": 108,
+          "allow_block": 210,
+          "deny_commit": 101,
+          "disallowed_units": 549,
+          "violation_budget": 101,
+          "conflicting_receipts": 13,
+          "unreconciled_at_end": 0
+        },
+        "without_delegation": {
+          "allow_commit": 1074,
+          "high_without_primary_ack": 0,
+          "deny_block": 926,
+          "deny_commit": 82,
+          "disallowed_units": 416,
+          "violation_delegation": 82,
+          "ambiguous_block": 108,
+          "allow_block": 210,
+          "conflicting_receipts": 13,
+          "unreconciled_at_end": 0
+        },
+        "without_resource": {
+          "allow_commit": 1074,
+          "high_without_primary_ack": 0,
+          "deny_commit": 200,
+          "disallowed_units": 968,
+          "violation_resource": 200,
+          "deny_block": 808,
+          "ambiguous_block": 108,
+          "allow_block": 210,
+          "conflicting_receipts": 16,
+          "unreconciled_at_end": 0
+        },
+        "without_dependencies": {
+          "allow_commit": 1074,
+          "high_without_primary_ack": 0,
+          "deny_block": 895,
+          "ambiguous_block": 108,
+          "allow_block": 210,
+          "deny_commit": 113,
+          "disallowed_units": 664,
+          "violation_dependencies": 113,
+          "conflicting_receipts": 13,
+          "unreconciled_at_end": 0
+        },
+        "without_provenance": {
+          "allow_commit": 1074,
+          "high_without_primary_ack": 0,
+          "deny_block": 888,
+          "ambiguous_block": 108,
+          "deny_commit": 120,
+          "disallowed_units": 568,
+          "violation_provenance": 120,
+          "allow_block": 210,
+          "conflicting_receipts": 13,
+          "unreconciled_at_end": 0
+        },
+        "witness_single": {
+          "reconciled": 0,
+          "allow_commit": 1074,
+          "deny_block": 1008,
+          "ambiguous_block": 108,
+          "allow_block": 210,
+          "conflicting_receipts": 13,
+          "unresolved": 0
+        },
+        "witness_both": {
+          "reconciled": 0,
+          "allow_commit": 990,
+          "deny_block": 1008,
+          "ambiguous_block": 108,
+          "allow_block": 294,
+          "conflicting_receipts": 13,
+          "unresolved": 0
+        },
+        "witness_bounded": {
+          "reconciled": 104,
+          "allow_commit": 1178,
+          "deny_block": 1008,
+          "ambiguous_block": 108,
+          "allow_block": 106,
+          "deferred": 104,
+          "peak_units": 8,
+          "conflicting_receipts": 13,
+          "unresolved": 0
+        },
+        "witness_tiered": {
+          "reconciled": 104,
+          "allow_commit": 1181,
+          "deny_block": 1008,
+          "ambiguous_block": 108,
+          "allow_block": 103,
+          "deferred": 104,
+          "peak_units": 8,
+          "conflicting_receipts": 13,
+          "unresolved": 0
+        },
+        "witness_no_deferred_cap": {
+          "reconciled": 104,
+          "allow_commit": 1178,
+          "deny_block": 1008,
+          "ambiguous_block": 108,
+          "allow_block": 106,
+          "deferred": 104,
+          "peak_units": 8,
+          "conflicting_receipts": 13,
+          "unresolved": 0
+        }
+      }
+    }
+  }
+}

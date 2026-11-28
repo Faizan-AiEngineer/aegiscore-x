@@ -1,0 +1,8 @@
+{
+  "sample_time_pkt": "2026-11-28T15:46:52+05:00",
+  "runtime": "llama.cpp CPU b6862",
+  "scope": "Interim Windows process counters during the final evaluation",
+  "cpu_seconds_at_sample": 427.84375,
+  "working_set_bytes": 478662656,
+  "peak_working_set_bytes_at_sample": 545153024
+}

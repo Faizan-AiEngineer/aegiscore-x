@@ -1,0 +1,7 @@
+Workload or driver,Metric and sample,p50 / p95 / p99 (ms)
+PostgreSQL 40,Successful end-to-end (n=13),"1,152.22 / 1,165.97 / 1,169.62"
+PostgreSQL 100,Successful end-to-end (n=13),"1,027.68 / 1,059.69 / 1,068.44"
+PostgreSQL 500,Successful end-to-end (n=13),880.20 / 885.37 / 887.76
+"PostgreSQL 1,000",Successful end-to-end (n=13),981.72 / 987.62 / 989.32
+Genuine model,Whole workflow (n=50),"3,567.15 / 10,441.51 / 10,885.58"
+Deterministic,Whole workflow (n=50),69.21 / 176.24 / 186.65

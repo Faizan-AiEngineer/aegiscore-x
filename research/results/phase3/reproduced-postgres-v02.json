@@ -1,0 +1,32 @@
+{
+  "backend": "PostgreSQL 17.12 on x86_64-windows, compiled by msvc-19.44.35230, 64-bit",
+  "runs": [
+    {
+      "requests": 40,
+      "workers": 8,
+      "committed": 13,
+      "blocked": 27,
+      "gross": 39000,
+      "cap": 40000,
+      "seconds": 2.00552880000032,
+      "throughput": 19.944864416802996,
+      "client_cpu_seconds": 1.25,
+      "peak_traced_python": 296061,
+      "database_bytes": 9139891,
+      "witness_bytes": 167936,
+      "authorization_p50_ms": 238.769,
+      "authorization_p95_ms": 423.028,
+      "authorization_p99_ms": 447.029,
+      "end_to_end_commit_p50_ms": 770.366,
+      "end_to_end_commit_p95_ms": 797.261,
+      "end_to_end_commit_p99_ms": 809.923
+    }
+  ],
+  "resilience": {
+    "transaction_rollback": true,
+    "server_restarted": true,
+    "reservation_survived": true,
+    "duplicate_effects": 0,
+    "post_revocation_commits": 0
+  }
+}

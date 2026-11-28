@@ -1,0 +1,9 @@
+-r requirements.txt
+httpx2==2.16.2
+hypothesis==6.170.23
+pip-audit==2.10.1
+playwright==1.65.2
+pytest==9.2.0
+ruff==0.17.6
+
+mypy==2.4.1

@@ -1,0 +1,18 @@
+{
+  "expiry_release": true,
+  "concurrent_revocation": [
+    {
+      "commit_before_revocation": false,
+      "grant_before_revocation": false
+    },
+    {
+      "commit_before_revocation": true,
+      "grant_before_revocation": false
+    },
+    {
+      "commit_before_revocation": true,
+      "grant_before_revocation": false
+    }
+  ],
+  "immediate_restart_preserved_committed_effect": true
+}

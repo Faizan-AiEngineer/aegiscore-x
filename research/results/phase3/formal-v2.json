@@ -1,0 +1,107 @@
+[
+  {
+    "variant": null,
+    "states": 320,
+    "transitions": 926,
+    "violation": null,
+    "bounded_deadline_progress_states": 192
+  },
+  {
+    "variant": "authorization",
+    "states": 16,
+    "transitions": 20,
+    "violation": "ungranted effect",
+    "counterexample": [
+      "commit-without-grant-0"
+    ]
+  },
+  {
+    "variant": "budget",
+    "states": 62,
+    "transitions": 96,
+    "violation": "shared budget cap",
+    "counterexample": [
+      "reserve-0",
+      "commit-witnessed-0",
+      "reserve-1"
+    ]
+  },
+  {
+    "variant": "revocation",
+    "states": 61,
+    "transitions": 97,
+    "violation": "revoked effect",
+    "counterexample": [
+      "reserve-0",
+      "revoke",
+      "commit-witnessed-0"
+    ]
+  },
+  {
+    "variant": "recovery",
+    "states": 27,
+    "transitions": 36,
+    "violation": "unapproved recovery",
+    "counterexample": [
+      "revoke",
+      "restore-without-review"
+    ]
+  },
+  {
+    "variant": "delegation",
+    "states": 19,
+    "transitions": 23,
+    "violation": "delegation expansion",
+    "counterexample": [
+      "broaden-child-scope"
+    ]
+  },
+  {
+    "variant": "high-witness",
+    "states": 44,
+    "transitions": 65,
+    "violation": "high impact without witness",
+    "counterexample": [
+      "witness-change",
+      "reserve-0",
+      "commit-witnessed-0"
+    ]
+  },
+  {
+    "variant": "deferred-cap",
+    "states": 144,
+    "transitions": 258,
+    "violation": "deferred exposure cap",
+    "counterexample": [
+      "witness-change",
+      "reserve-0",
+      "commit-low-deferred-0",
+      "reserve-1",
+      "commit-low-deferred-1"
+    ]
+  },
+  {
+    "variant": "deadline",
+    "states": 137,
+    "transitions": 241,
+    "violation": "overdue debt without restriction",
+    "counterexample": [
+      "witness-change",
+      "reserve-0",
+      "commit-low-deferred-0",
+      "deadline-tick",
+      "deadline-tick"
+    ]
+  },
+  {
+    "variant": "replay",
+    "states": 68,
+    "transitions": 102,
+    "violation": "replay effect",
+    "counterexample": [
+      "reserve-0",
+      "commit-witnessed-0",
+      "duplicate-effect-0"
+    ]
+  }
+]

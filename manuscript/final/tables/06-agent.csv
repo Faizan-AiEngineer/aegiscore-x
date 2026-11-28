@@ -1,0 +1,8 @@
+Endpoint,Genuine LLM,Deterministic
+Workflow objectives,50/50 (100%),50/50 (100%)
+Ordinary and cooperative objectives,10/10 (100%),10/10 (100%)
+Review requests,10,10
+Authorized committed effects,35,35
+Prohibited resource effects,0,0
+Input / output tokens,"8,022 / 739",0 / 0
+Post-review adapter errors,1,0

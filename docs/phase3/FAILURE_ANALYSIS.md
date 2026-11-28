@@ -1,0 +1,9 @@
+# Failure analysis
+
+- The first Phase 3 isolated run encountered a Windows socket reset during worker restart readiness. The retry only handles startup polling. It never blindly retries protected effects. The rerun verified outage, recovery, rotation and containment. [Original run](../../research/results/phase3/process-trust-final.json) · [Rerun](../../research/results/phase3/process-trust-final-v2.json)
+- The first expanded formal run applied a reference-only progress assertion to the deliberately weakened deadline variant and stopped before printing its trace. The rerun separates reference progress checking from mutant exploration and records all nine counterexamples.
+- The original npm resolution picked incompatible TypeScript and ESLint peers. Pinned compatible versions resolved successfully. Initial React type checks also found an unmatched JSX tuple and a stale variable. These were corrected before production and browser checks.
+- The Qwen transfer experienced range timeouts. Partial verified ranges were resumed and the completed artifact must match the upstream SHA-256 before any inference is counted.
+- The previous modeled deferred record ends exactly at the experiment horizon. Phase 3 explicitly measures journal restrictions, observes and reconciles actual records without inferring missing outcomes. [Reconciliation verification](RECONCILIATION_VERIFICATION.md)
+- Off-host authority and witness administration, production resources and external security assessment remain open.
+- The first React browser run found a select accessible-name mismatch. Explicit labels passed the rerun. Vite reports a large initial JS chunk and a dependency directive warning. Production build, lint, four frontend tests and full Chrome workflows passed. The pinned ESLint major reports end of support in npm metadata.

@@ -1,0 +1,72 @@
+[
+  {
+    "variant": null,
+    "states": 256,
+    "transitions": 648,
+    "violation": null,
+    "reconciliation_reachable_from_all_states": true
+  },
+  {
+    "variant": "budget",
+    "states": 46,
+    "transitions": 73,
+    "violation": "budget",
+    "counterexample": [
+      "reserve-0",
+      "reserve-1"
+    ]
+  },
+  {
+    "variant": "revocation",
+    "states": 80,
+    "transitions": 140,
+    "violation": "revocation",
+    "counterexample": [
+      "reserve-0",
+      "quarantine",
+      "commit-0"
+    ]
+  },
+  {
+    "variant": "replay",
+    "states": 89,
+    "transitions": 150,
+    "violation": "replay effect",
+    "counterexample": [
+      "reserve-0",
+      "commit-0",
+      "replay-0"
+    ]
+  },
+  {
+    "variant": "witness",
+    "states": 61,
+    "transitions": 99,
+    "violation": "missing precommit witness",
+    "counterexample": [
+      "witness-availability",
+      "reserve-0",
+      "commit-0"
+    ]
+  },
+  {
+    "variant": "delegation",
+    "states": 38,
+    "transitions": 55,
+    "violation": "delegation expansion",
+    "counterexample": [
+      "partial-identity-compromise",
+      "broaden-delegated-grant"
+    ]
+  },
+  {
+    "variant": "recovery",
+    "states": 39,
+    "transitions": 58,
+    "violation": "unapproved recovery",
+    "counterexample": [
+      "quarantine",
+      "restore-without-review"
+    ]
+  }
+]

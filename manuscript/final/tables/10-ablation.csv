@@ -1,0 +1,8 @@
+Condition,Endpoint,Outcome
+Strict without budget,Disallowed commit,"554/4,928 (11.24%)"
+Strict without delegation,Disallowed commit,"470/4,928 (9.54%)"
+Strict without resource check,Disallowed commit,"1,022/4,928 (20.74%)"
+Strict without dependency check,Disallowed commit,"465/4,928 (9.44%)"
+Strict without provenance,Disallowed commit,"516/4,928 (10.47%)"
+Strict without evidence,High-impact effect without required evidence,263
+Bounded without deferred cap,Legitimate commits / peak exposure,"5,924 / 9 units (baseline 5,922 / 8)"

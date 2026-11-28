@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AegisCore X local security operations console">
+  <title>AegisCore X · Security Operations</title>
+  <link rel="stylesheet" href="/assets/console.css">
+  <script src="/assets/console.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#view">Skip to workspace</a>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#command"><span class="mark" aria-hidden="true"><span></span></span><span>AegisCore <strong>X</strong><small>SECURITY INFRASTRUCTURE</small></span></a>
+      <nav id="navigation" aria-label="Workspaces"></nav>
+      <div class="sidefoot"><i></i> Local research profile</div>
+    </aside>
+    <div class="shell">
+      <header class="topbar"><span class="path"><span class="path-root">Operations <b> / </b></span> <span id="crumb">Command Center</span></span><div><span class="mode">SIMULATION</span><button id="session" class="quiet">Sign in</button></div></header>
+      <main id="view" tabindex="-1" aria-live="polite"></main>
+      <footer class="footer">AegisCore X <span>·</span> Local security operations</footer>
+    </div>
+  </div>
+  <dialog id="dialog"></dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

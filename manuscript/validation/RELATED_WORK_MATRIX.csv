@@ -1,0 +1,11 @@
+reference_key,primary contribution,overlap,distinction in AegisCore X
+agentdojo,Evaluation of agents on tool and security tasks,Utility and prohibited effect outcomes,New fixtures without cross-benchmark comparisons
+agentspec,Runtime rule specification and interventions,Runtime enforcement outside planner,Transactional budgets and witness-conditioned protected commits
+camel,Control-flow separation and value-level capabilities,Limit what an unsafe model can cause,Exact-action checks against shared committed state
+multicamel,Preservation of provenance across agent boundaries,Inter-agent trust and provenance,Scoped effects without end-to-end communication guarantees
+memory,Query-mediated memory poisoning,Persistent memory is an untrusted input,Local provenance quarantine rather than poisoning benchmark
+macaroon,Contextual caveats and delegated credentials,Attenuation and bounded authority,Exact action and state revalidation at commit
+myers,Decentralized information-flow control,Provenance and authority boundaries,No general propagation or declassification model
+nist,Resource-centric zero-trust architecture,Resource-side access checks,Prototype of a specific transactional boundary
+ct,Public log verification and append-only evidence,Evidence integrity and independent checks,Scoped witness and outbox with shared runtime anchors
+

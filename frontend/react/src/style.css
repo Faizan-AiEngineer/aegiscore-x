@@ -1,0 +1,33 @@
+:root{color-scheme:dark;font-family:Inter,"Segoe UI",sans-serif;color:#e8f1f7;background:#09131e;font-size:15px;--muted:#a0b6c6;--line:#263b4c;--surface:#101e2c;--cyan:#7de8e9}
+*{box-sizing:border-box}body{margin:0}a{color:var(--cyan)}button,input,select,textarea{font:inherit}
+button{border:1px solid #38576b;color:#e8f1f7;background:#172b3b;border-radius:7px;padding:.55rem .83rem;cursor:pointer}
+button:hover,button:focus-visible{background:#244157}button:disabled{opacity:.55;cursor:wait}button.primary{background:#176064;border-color:#32888b;color:#e1ffff}button.primary:hover{background:#227579}
+input,select,textarea{display:block;width:100%;background:#0a1622;color:#edf4fa;border:1px solid #365164;border-radius:6px;padding:.53rem .65rem}textarea{min-height:5.2rem;resize:vertical}
+label{display:grid;gap:.38rem;color:#c0d1db;font-size:.9rem}input[type=checkbox]{width:auto;display:inline}label.checkbox{display:flex;align-items:center;gap:.5rem}
+:focus-visible{outline:2px solid #83eff1;outline-offset:3px}
+.skip{position:absolute;left:-100vw}.skip:focus{left:1rem;top:1rem;z-index:30;background:#101e2c;padding:.7rem}
+.shell{display:grid;grid-template-columns:258px minmax(0,1fr);min-height:100vh}
+.rail{height:100vh;position:sticky;top:0;display:flex;flex-direction:column;background:#0b1925;border-right:1px solid var(--line);padding:1.55rem 1rem 1rem;overflow:auto}
+.brand{display:flex;align-items:center;gap:.75rem;color:#ecf8fb;text-decoration:none;font-size:1.2rem;font-weight:750;margin:0 .4rem 1.5rem}
+.mark{color:var(--cyan);font-size:1.7rem;line-height:1}.brand b{color:var(--cyan)}.brand small{display:block;color:var(--muted);font-size:.68rem;letter-spacing:.07em;margin-top:.18rem}
+.nav-group{display:grid;gap:.25rem;margin-bottom:1rem}.nav-group>span{color:#829eae;font-size:.67rem;text-transform:uppercase;letter-spacing:.12em;padding-left:.56rem;margin-bottom:.23rem}
+.nav-group a{color:#b9cdda;text-decoration:none;display:flex;gap:.6rem;padding:.49rem .55rem;align-items:center;font-size:.88rem;border-radius:6px;white-space:nowrap}
+.nav-group a:hover,.nav-group a[aria-current=page]{color:#aef8f7;background:#173743}.nav-group a[aria-current=page]{box-shadow:inset 2px 0 #76eaed}
+.nav-icon{width:1rem;color:#6cc9d1}.rail-footer{margin-top:auto;padding:.7rem .5rem 0;font-size:.72rem;color:var(--muted)}
+.signal{display:inline-block;background:#7de8e9;border-radius:50%;width:.45rem;height:.45rem;margin-right:.45rem}
+.content{min-width:0;display:flex;flex-direction:column}.topbar{min-height:64px;padding:0 2.25rem;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;background:#0c1a27;color:var(--muted);gap:1rem}
+.topbar b{padding:0 .35rem;color:#568092}.topbar>div{display:flex;align-items:center;gap:.8rem}
+main{padding:2rem 2.25rem;max-width:1680px;width:100%;align-self:center;flex:1}footer{padding:1rem 2.25rem;color:#89a2b4;font-size:.8rem}footer span{margin:0 .4rem}
+.heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:1.45rem;gap:1rem}.heading h1{font-size:clamp(1.85rem,3vw,2.75rem);margin:0;letter-spacing:-.036em}.heading p{color:var(--muted);margin:.48rem 0 0}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.2rem 1.35rem;margin-bottom:1.05rem;min-width:0}
+.panel header{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:.85rem}
+h2{font-size:1.05rem;margin:0;letter-spacing:-.01em}.login{max-width:430px}.login h2,.login button{margin:.4rem 0 .85rem}.notice,.alert{padding:.8rem 1rem;border-left:3px solid #58b8bf;background:#102f3b;color:#d6f4fa;border-radius:4px}.alert{background:#3a232d;border-color:#ff9ba5;color:#ffd9db}
+.badge{display:inline-block;border:1px solid #305663;background:#102c38;color:#95edf0;font: .76rem "Cascadia Code",monospace;border-radius:5px;padding:.2rem .42rem;white-space:nowrap}.badge.danger{color:#ffafb5;border-color:#79414d;background:#381e28}.badge.warning{color:#ffda98;border-color:#6e5439;background:#372c23}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem;margin-bottom:1rem}.card{background:#122331;border:1px solid var(--line);border-radius:9px;padding:.95rem 1.1rem}.card span{color:var(--muted);font-size:.82rem}.card strong{display:block;margin-top:.43rem;color:var(--cyan);font-size:1.8rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem;margin-bottom:1rem}.actions{display:flex;gap:.4rem;flex-wrap:wrap}.filter{max-width:330px;display:grid;gap:.27rem;margin-bottom:.72rem}
+.table-scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:.85rem;text-align:left}th{color:#a7c3d1;background:#132735;font-weight:620;white-space:nowrap}th,td{padding:.58rem .66rem;border-bottom:1px solid #263b4a;vertical-align:top}td{max-width:34rem;overflow-wrap:anywhere}tbody tr:last-child td{border:0}
+.details{max-height:34rem;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:#0a1722;border:1px solid #263c4b;border-radius:7px;padding:1rem;color:#c2e5ee;font: .83rem/1.55 "Cascadia Code",monospace}
+.dim{color:var(--muted)}.graph{height:410px;border-radius:8px;overflow:hidden;background:#0b1825;border:1px solid var(--line)}.graph .react-flow__node{color:#d8f3f7;background:#143243;border:1px solid #3c6a7d}.graph .react-flow__controls button{color:#e8f1f7}
+.recharts-default-tooltip{color:#101e2c}.chart{height:250px;min-width:0}
+@media(max-width:1000px){.shell{grid-template-columns:1fr}.rail{position:static;height:auto;padding:.8rem;border:0;border-bottom:1px solid var(--line)}.rail nav{display:flex;gap:.8rem;overflow:auto}.nav-group{display:flex;margin:0}.nav-group>span,.rail-footer{display:none}.brand{margin:.2rem 0 .7rem}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){main,.topbar,footer{padding-left:1rem;padding-right:1rem}.topbar,.heading{align-items:center}.topbar>div{gap:.3rem}.split,.fields{grid-template-columns:1fr}.panel{padding:1rem}.heading{align-items:start}.heading button{white-space:nowrap}td,th{min-width:100px}.graph{height:360px}}

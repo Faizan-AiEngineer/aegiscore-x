@@ -1,0 +1,19 @@
+{
+  "processes": 8,
+  "authority_health": {
+    "identity": "reachable",
+    "policy": "reachable",
+    "exposure": "reachable",
+    "environment": "reachable",
+    "evidence": "reachable"
+  },
+  "direct_uncredentialed_resource": 401,
+  "altered_action": 403,
+  "witness_outage": 503,
+  "restart_then_commit": 2,
+  "simulated_tool_results": [
+    "committed",
+    "committed"
+  ],
+  "failure": "ConnectionResetError"
+}

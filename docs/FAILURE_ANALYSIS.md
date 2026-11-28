@@ -1,0 +1,8 @@
+# Failure analysis
+
+- Mandatory evidence acknowledgement reduced availability. The full modeled profile denied 25,166 otherwise legitimate cases when the witness was unavailable. The implementation also refuses a protected effect if the precommit write fails.
+- An interruption after the resource commits can leave only a signed start in the independent ledger. The state outbox reconciles the observed outcome if state survives. Reconstruction leaves interrupted or missing results unknown until evidence arrives.
+- One benchmark attempt failed after completing its workload because a SQLite readonly handle was held during Windows scratch directory cleanup. The fix explicitly closes the handle and reads the chain and checkpoint in one read transaction. The earlier result and failed-attempt account were preserved. [Revision history](../research/results/revision-history.md)
+- Initial Chrome attempts exposed a select accessible-name mismatch and an HTML form control named `id` shadowing the form's ID. The check now passed on the installed browser after both corrections.
+- Earlier successful test passes used pytest's Windows default temporary directory on C:. Later runs route fixture databases to the D-drive checkout. The automatic execution policy rejected removal of the earlier scratch directories. Only the disposable test workspaces remain there. Release artifacts and runtime dependencies are in the D-drive project.
+- The bounded model's three failing mutants are expected negative controls. Original traces appear beside the successful model run. [Formal results](FORMAL_VERIFICATION.md)
